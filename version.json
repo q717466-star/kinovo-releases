@@ -1,10 +1,10 @@
 {
-  "version": "1.2.76",
-  "versionName": "1.2.76",
-  "versionCode": 103,
-  "changelog": "v1.2.76:\n• Размер APK уменьшен более чем в 5 раз (~15 МБ): отключены встроенные торренты и лишняя архитектура x86_64\n• Оптимизация ОЗУ: адаптивный кэш картинок под объём памяти телефона и автоматическая очистка в фоне (onTrimMemory)\n• Новые экраны в стиле Apple TV: «Обзор категорий» в поиске, единая «Медиатека» (Очередь / Продолжить / История), шторка профиля и обновлённые экраны актёров и подборок\n• Контекстная шторка серии (··· / удержание): полное описание, отметка «Просмотрено» и быстрый запуск/скачивание\n• Плавное открытие карточки фильма с умной технической шторкой до 850 мс",
-  "downloadUrl": "https://raw.githubusercontent.com/q717466-star/kinovo-releases/main/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/q717466-star/kinovo-releases/main/app-release.apk",
-  "apkSize": 15735885,
-  "sha256": "f59bdcd9e9e613f81cf0daecd5dfbd8d251fecc2cf3df98be7b9fd52e427540f"
+    "version":  "1.2.77",
+    "versionName":  "1.2.77",
+    "versionCode":  104,
+    "changelog":  "v1.2.77 (Build 104):\n• Ребрендинг приложения в Lumon: новая иконка, экран запуска и обновлённый интерфейс\n• Новый каталог и полки в стиле Amediateka: быстрые категории под баннером, скошенные карточки Топ-10, возрастные метки и переключение вида «сетка / список»\n• Улучшенные постеры и русские логотипы (ClearArt), оптимизация загрузки WebP и предзагрузка обложек\n• Поддержка открытия ссылок sinemo.online прямо в приложении и улучшенная работа в офлайне\n• Улучшения стабильности плеера и навигации",
+    "downloadUrl":  "https://raw.githubusercontent.com/q717466-star/kinovo-releases/main/app-release.apk",
+    "apkUrl":  "https://raw.githubusercontent.com/q717466-star/kinovo-releases/main/app-release.apk",
+    "apkSize":  13520326,
+    "sha256":  "54285df63ffaefa221851f1f0f7859063ab476e1b86647b721ec7ed0bd77bb6d"
 }
